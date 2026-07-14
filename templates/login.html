@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - MovieVerse</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+                        url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .login-card{
+            background: rgba(0,0,0,0.85);
+            border-radius:20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-control{
+            background:#1e1e1e;
+            border:none;
+            color:white;
+        }
+
+        .form-control:focus{
+            background:#1e1e1e;
+            color:white;
+            box-shadow:none;
+            border:1px solid #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+
+    <div class="card login-card text-white shadow-lg p-4" style="width:430px;">
+
+        <div class="text-center mb-4">
+            <h1 class="display-3">🎬</h1>
+            <h2 class="fw-bold text-danger">MovieVerse</h2>
+            <p class="text-secondary">Welcome Back!</p>
+        </div>
+
+        <form method="POST">
+
+            <div class="mb-3">
+                <label>Username</label>
+                <input type="text"
+                       class="form-control"
+                       name="username"
+                       placeholder="Masukkan username"
+                       required>
+            </div>
+
+            <div class="mb-4">
+                <label>Password</label>
+                <input type="password"
+                       class="form-control"
+                       name="password"
+                       placeholder="Masukkan password"
+                       required>
+            </div>
+
+            <button class="btn btn-danger w-100 py-2">
+                Login
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+            Belum punya akun?
+            <a href="/register" class="text-danger text-decoration-none">
+                Register
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
